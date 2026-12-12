@@ -8,3 +8,6 @@
     + Thông thường ta sẽ chỉ dùng nghiệm nhỏ nhất để phù hợp với cả biến có dấu lẫn ko dấu. Thêm `min` vào.
     + <img width="620" height="27" alt="image" src="https://github.com/user-attachments/assets/74e493ff-ef96-45ae-924d-1b89cbcd7fc7" />
 
+* Để tính offset chuẩn khi tính địa chỉ libc base từ libc mà ta đã leak được thì cái địa chỉ đó được hiện ra với offset là dịa chỉ sau lệnh call nên ta phải lấy đúng địa chỉ phía sau lệnh call mới là offset chính xác 
+ - <img width="602" height="508" alt="image" src="https://github.com/user-attachments/assets/41906030-5898-49c5-868e-5dd18d1fc218" />
+ - Như ở đây offset của __libc_start_call_main để tính ra `libc_base` là 29d90
