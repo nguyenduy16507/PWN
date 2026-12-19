@@ -11,4 +11,6 @@
 * Để tính offset chuẩn khi tính địa chỉ libc base từ libc mà ta đã leak được thì cái địa chỉ đó được hiện ra với offset là dịa chỉ sau lệnh call nên ta phải lấy đúng địa chỉ phía sau lệnh call mới là offset chính xác 
  - <img width="602" height="508" alt="image" src="https://github.com/user-attachments/assets/41906030-5898-49c5-868e-5dd18d1fc218" />
  - Như ở đây offset của __libc_start_call_main để tính ra `libc_base` là 29d90
-* khi gặp lỗi formatstring ta muốn leak được giá trị tại 1 địa chỉ ra thì cần tính offset tới địa chỉ đó bằng `p/d (dia_chi_can_leak - dia_chi_goc(rsp))/8 +6` : đây là giá trị hệ thập phân.
+* khi gặp lỗi formatstring ta muốn leak được giá trị tại 1 địa chỉ ra thì cần tính offset tới địa chỉ đó bằng `p/d (dia_chi_can_leak - dia_chi_goc(rsp))/8 +6` : đây là giá trị hệ thập phân
+* <img width="554" height="458" alt="image" src="https://github.com/user-attachments/assets/8e17ab55-4a68-44d1-823f-23e8d0af552f" />
+
