@@ -14,3 +14,4 @@
 * khi gặp lỗi formatstring ta muốn leak được giá trị tại 1 địa chỉ ra thì cần tính offset tới địa chỉ đó bằng `p/d (dia_chi_can_leak - dia_chi_goc(rsp))/8 +6` : đây là giá trị hệ thập phân
 * <img width="554" height="458" alt="image" src="https://github.com/user-attachments/assets/8e17ab55-4a68-44d1-823f-23e8d0af552f" />
 
+* <img width="479" height="610" alt="image" src="https://github.com/user-attachments/assets/e1a3a230-024e-4790-b084-5d9b8ce7b9ee" />
